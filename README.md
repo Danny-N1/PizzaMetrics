@@ -111,6 +111,12 @@ Copyright (c) 2026 Danny Numic
 ### Dataset
 The dataset was sourced from Kaggle and remains subject to the
 original dataset's terms of use.
+
+## Artificial Intelligence (AI) Declaration
+I have used OpenAI's ChatGPT as a support tool during this project. I have used AI to generate and optimize code. ChatGPT was also used to explain Python code, suggest formulations, and provide feedback on structure, functions, and documentation.
+
+Ideas, hypotheses, analysis and design choices were all made by the me. 
+
 ## References
 
 - ColorBrewer2. *Set2 qualitative colour scheme*. 
